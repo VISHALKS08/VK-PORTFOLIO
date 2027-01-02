@@ -7,7 +7,7 @@ A responsive, CSS-only animated personal portfolio. It uses HTML and CSS only; t
 - CSS-only mobile navigation menu
 - CSS animated stars, glowing orbs, 3D-style floating shapes and project illustration
 - About, expertise, skills, education, project and contact sections
-- Supplied profile photo at `assets/profile.webp`
+- Supplied profile photo at `assets/profile.png`
 - Responsive desktop, tablet and mobile layouts
 
 ## Publish with GitHub Pages
@@ -20,4 +20,4 @@ A responsive, CSS-only animated personal portfolio. It uses HTML and CSS only; t
 ## Edit
 - Change content and contact details in `index.html`.
 - Change colours, layout and CSS animations in `style.css`.
-- Replace `assets/profile.webp` to use a different portrait, keeping the same filename.
+- Replace `assets/profile.png` to use a different portrait, keeping the same filename.
